@@ -32,5 +32,5 @@ This project represents the **Task 1** milestone of the "First REST API Spring" 
 | **GET** | `/` | Returns the welcome message and logo |
 
 ## 👨‍💻 Author
-* **Student:** Selman Uygurtürk
+* **Student:** Kardelen Su Kurt / 72564
 * **Task:** #1 - Project Setup & Hello World
